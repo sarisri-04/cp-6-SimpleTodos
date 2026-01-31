@@ -1,0 +1,26 @@
+/* Write your CSS here */
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 15px;
+}
+
+.sub-heading {
+  color: #000000;
+  font-size: 18px;
+  font-family: 'Roboto';
+  margin: 0;
+  width: 75%;
+}
+
+.button {
+  background-color: #ffffff;
+  color: #ff0b37;
+  border: 2px solid #ffc2a0;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  outline: none;
+}
